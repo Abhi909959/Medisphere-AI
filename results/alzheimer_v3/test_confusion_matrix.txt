@@ -1,0 +1,13 @@
+Rows = Actual classes
+Columns = Predicted classes
+
+0: Mild_Demented
+1: Moderate_Demented
+2: Non_Demented
+3: Very_Mild_Demented
+
+Confusion Matrix:
+[[100   3  19  57]
+ [  4   6   0   3]
+ [ 73   3 462 102]
+ [ 88   7 156 197]]

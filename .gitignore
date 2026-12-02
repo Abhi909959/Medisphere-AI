@@ -16,3 +16,8 @@ dataset/
 
 # Secrets
 .env
+
+# Alzheimer's model backups
+models/alzheimer/alzheimer_model.keras
+models/alzheimer/alzheimer_model_v1_backup.keras
+models/alzheimer/alzheimer_model_v2.keras
